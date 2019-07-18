@@ -1,4 +1,4 @@
-Welcome to the **Client-API-LibraryWiki** in GitHub.  
+Welcome to the **Client API LibraryWiki** in GitHub.  
 Here you can find the following information about the system:
 
 * [Installation](Installation)
