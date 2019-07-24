@@ -4,6 +4,6 @@
 
   * [Home](https://github.com/CSOIreland/Client-API-Library/wiki/API-Library)
   * [API Library CSS](API-Library-CSS)
-  * [API Library CSS](API-Library-JS)
+  * [API Library Java Script ](API-Library-JS)
 
 </details>
