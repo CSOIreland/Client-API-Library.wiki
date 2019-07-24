@@ -33,13 +33,19 @@ The folder contains `Template `definitions for Client API Library.
   * `template\entity\sample01\js\sample01.js` - Template Java Script code for Client API Library sample02.js.
   * `template\entity\sample01\css\sample01.css` - Template styling definition for Client API Library sample02.css.
 
-
+* `template\js  
   
 
+* `template\js\app.constant.js` - Template Java Script code for Client API Library app.constant.js.
+* `template\js\app.global.js` - Template Java Script code for Client API Library app.global.js.
+* `template\js\app.library.js` - Template Java Script code for Client API Library app.library.js.
+* `template\js\app.plugin.js` - Template Java Script code for Client API Library app.plugin.js.
+
 * `xxx` - Template styling definition for Client API Library xxx.
 * `xxx` - Template styling definition for Client API Library xxx.
 * `xxx` - Template styling definition for Client API Library xxx.
 * `xxx` - Template styling definition for Client API Library xxx.
+
 
 
 
