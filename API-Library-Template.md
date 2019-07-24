@@ -30,15 +30,22 @@ The folder contains `Template `definitions for Client API Library.
 
 * `template\js  
   
+  * `template\js\app.constant.js` - Template Java Script code for Client API Library app.constant.js.
+  * `template\js\app.global.js` - Template Java Script code for Client API Library app.global.js.
+  * `template\js\app.library.js` - Template Java Script code for Client API Library app.library.js.
+  * `template\js\app.plugin.js` - Template Java Script code for Client API Library app.plugin.js.
 
-* `template\js\app.constant.js` - Template Java Script code for Client API Library app.constant.js.
-* `template\js\app.global.js` - Template Java Script code for Client API Library app.global.js.
-* `template\js\app.library.js` - Template Java Script code for Client API Library app.library.js.
-* `template\js\app.plugin.js` - Template Java Script code for Client API Library app.plugin.js.
+* `template\template
 
-* `xxx` - Template styling definition for Client API Library xxx.
-* `xxx` - Template styling definition for Client API Library xxx.
-* `xxx` - Template styling definition for Client API Library xxx.
-* `xxx` - Template styling definition for Client API Library xxx.
-
-
+  * `template\template\css\footer.css` - Template styling definition for Client API Library xxx.
+  * `template\template\css\header.css` - Template styling definition for Client API Library xxx.
+  * `template\template\css\navigation.css` - Template styling definition for Client API Library xxx.
+  * `template\template\js\footer.js` - Template Java Script code for Client API Library app.plugin.js.
+  * `template\template\js\header.js` - Template Java Script code for Client API Library app.plugin.js.
+  * `template\template\js\navigation.js` - Template Java Script code for Client API Library app.plugin.js.
+  * `template\template\footer.html` - Template HTML page for Client API Library footer.html.
+  * `template\template\header.html` - Template HTML page for Client API Library header.html.
+  * `template\template\modal.html` - Template HTML page for Client API Library modal.html.
+  * `template\template\navigation.html` - Template HTML page for Client API Library navigation.html.
+  * `template\template\spinner.html` - Template HTML page for Client API Library spinner.html.
+  * `template\index.html` - Template HTML page for Client API Library index.html.
