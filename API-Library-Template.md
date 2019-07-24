@@ -11,7 +11,36 @@ The folder contains `Template `definitions for Client API Library.
 
 ![image](https://user-images.githubusercontent.com/5030226/61801665-145b5c00-ae27-11e9-8ef3-47fef74bea18.png)
 
-* `css\api.plugin.css` - `css` styling definition for API - Plugin: `Scroll to Top`, `Spinner`.
-* `css\api.plugin.dragndrop.css` - styling definition for - Plugin: `dragndrop`
+* `template\css\app.bootstrap.guideline.css` - Template styling definition for Client API Library app.bootstrap.guideline 
+[Bootstrap v4.1.3](https://getbootstrap.com/).
+
+
+* `template\css
+
+  * `template\css\app.bootstrap.override.css` - Template styling definition for Client API Library app.bootstrap.override.css.
+  * `template\css\app.library.css` - Template styling definition for Client API Library app.library.css.
+  * `template\css\app.media.css` - Template styling definition for Client API Library app.media.css.
+
+* `template\entity  
+
+  * `template\entity\menu01\sample02\index.html` - Template HTML page for Client API Library index.html.
+  * `template\entity\menu01\sample02\js\sample02.js` - Template Java Script code for Client API Library sample02.js.
+  * `template\entity\menu01\sample02\css\sample02.css` - Template styling definition for Client API Library sample02.css.
+  * `template\entity\menu01\sample03\index.html` - Template HTML page for Client API Library index.html.
+  * `template\entity\menu01\sample03\js\sample02.js` - Template Java Script code for Client API Library sample03.js.
+  * `template\entity\menu01\sample03\css\sample02.css` - Template styling definition for Client API Library sample03.css.
+  * `template\entity\sample01\index.html` - Template HTML page for Client API Library index.html.
+  * `template\entity\sample01\js\sample01.js` - Template Java Script code for Client API Library sample02.js.
+  * `template\entity\sample01\css\sample01.css` - Template styling definition for Client API Library sample02.css.
+
+
+
+
+* `xxx` - Template styling definition for Client API Library xxx.
+* `xxx` - Template styling definition for Client API Library xxx.
+* `xxx` - Template styling definition for Client API Library xxx.
+* `xxx` - Template styling definition for Client API Library xxx.
+
+
 
 </details>
