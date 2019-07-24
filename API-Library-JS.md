@@ -2,11 +2,6 @@
 
 ### js Folder 
 
-<details>
-<summary>
-Root folder - js Folder - Details
-</summary>
-
 The folder contains Java Script code for Specific Application and specific 3rd Party libraries.
 
 ![image](https://user-images.githubusercontent.com/5030226/61801005-f8a38600-ae25-11e9-92c4-384e59e0f57d.png)
@@ -17,5 +12,3 @@ The folder contains Java Script code for Specific Application and specific 3rd P
 - `js\api.library.js` - Client API Library.
 - `js\api.plugin.dragndrop.js` - Client API Library Plugin - Drag and Drop.
 - `js\api.plugin.js` - Client API Library Plugins Java Script code: `Cookie consent`, `Return To Top`.
-
-</details>
