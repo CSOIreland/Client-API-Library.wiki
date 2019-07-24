@@ -1,4 +1,4 @@
-[Home](Home) / [API Library](API-Library)
+[Home](Home) / [Client API Library](API-Library)
 
 ### The PxStat Application _Client API Library_ available documentation and resources. 
 Here you can find the following information about the **Client API Library**:
