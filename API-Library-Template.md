@@ -2,11 +2,6 @@
 
 ### Template Folder 
 
-<details>
-<summary>
-Root folder - Template Folder - Details
-</summary>
-
 The folder contains `Template `definitions for Client API Library.
 
 ![image](https://user-images.githubusercontent.com/5030226/61801665-145b5c00-ae27-11e9-8ef3-47fef74bea18.png)
@@ -47,6 +42,3 @@ The folder contains `Template `definitions for Client API Library.
 * `xxx` - Template styling definition for Client API Library xxx.
 
 
-
-
-</details>
