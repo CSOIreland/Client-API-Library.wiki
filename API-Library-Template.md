@@ -37,9 +37,9 @@ The folder contains `Template `definitions for Client API Library.
 
 * `template\template
 
-  * `template\template\css\footer.css` - Template styling definition for Client API Library xxx.
-  * `template\template\css\header.css` - Template styling definition for Client API Library xxx.
-  * `template\template\css\navigation.css` - Template styling definition for Client API Library xxx.
+  * `template\template\css\footer.css` - Template styling definition for Client API Library footer.css.
+  * `template\template\css\header.css` - Template styling definition for Client API Library header.css.
+  * `template\template\css\navigation.css` - Template styling definition for Client API Library navigation.css.
   * `template\template\js\footer.js` - Template Java Script code for Client API Library app.plugin.js.
   * `template\template\js\header.js` - Template Java Script code for Client API Library app.plugin.js.
   * `template\template\js\navigation.js` - Template Java Script code for Client API Library app.plugin.js.
@@ -49,3 +49,4 @@ The folder contains `Template `definitions for Client API Library.
   * `template\template\navigation.html` - Template HTML page for Client API Library navigation.html.
   * `template\template\spinner.html` - Template HTML page for Client API Library spinner.html.
   * `template\index.html` - Template HTML page for Client API Library index.html.
+
