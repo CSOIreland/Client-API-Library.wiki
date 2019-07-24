@@ -34,7 +34,7 @@ The folder contains `Template `definitions for Client API Library.
   * `template\entity\sample01\css\sample01.css` - Template styling definition for Client API Library sample02.css.
 
 
-
+  
 
 * `xxx` - Template styling definition for Client API Library xxx.
 * `xxx` - Template styling definition for Client API Library xxx.
