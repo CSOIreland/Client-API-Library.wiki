@@ -2,7 +2,7 @@
 
 ### js Folder 
 
-The folder contains Java Script code for Specific Application and specific 3rd Party libraries.
+The folder contains Java Script code for Client API Library, configuration, Constans, json-stat and plugin's.
 
 ![image](https://user-images.githubusercontent.com/5030226/61801005-f8a38600-ae25-11e9-92c4-384e59e0f57d.png)
 
