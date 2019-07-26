@@ -4,7 +4,7 @@ Here you can find the following information about the system:
 * [Structure](API-Library-Structure)
 * [Bootstrap](API-Library-Bootstrap)
 * [CSS](CSS)
-* [JS](API-Library-JS)
+* [JS](JS)
 * [Test](Test)
 
 Please raise a [New Issue](https://github.com/CSOIreland/Client-API-Library/issues/new/choose) if you have any query about the documentation or the system.
