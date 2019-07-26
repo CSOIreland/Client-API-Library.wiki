@@ -1,8 +1,8 @@
 Welcome to the **Client API Library Wiki** in GitHub.  
 Here you can find the following information about the system:
 
-* [Structure](API-Library-Structure)
-* [Bootstrap](API-Library-Bootstrap)
+* [Structure](Structure)
+* [Bootstrap](Bootstrap)
 * [CSS](CSS)
 * [JS](JS)
 * [Test](Test)
