@@ -1,4 +1,4 @@
-[Home](Home) / [Client API Library](API-Library) / [API Library Java Script](API-Library-JS)
+[Home](Home) / [Client API Library](API-Library) / [JS](JS)
 
 ### js Folder 
 
