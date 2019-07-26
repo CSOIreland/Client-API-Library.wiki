@@ -1,4 +1,3 @@
-* [Home](https://github.com/CSOIreland/Client-API-Library/wiki/API-Library)
 * [Structure](API-Library-Structure)
 * [Bootstrap](API-Library-Bootstrap)
 * [CSS](API-Library-CSS)
