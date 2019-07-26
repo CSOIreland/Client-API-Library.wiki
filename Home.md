@@ -3,7 +3,7 @@ Here you can find the following information about the system:
 
 * [Structure](API-Library-Structure)
 * [Bootstrap](API-Library-Bootstrap)
-* [CSS](API-Library-CSS)
+* [CSS](CSS)
 * [JS](API-Library-JS)
 * [Test](Test)
 
