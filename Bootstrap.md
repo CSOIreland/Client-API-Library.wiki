@@ -3,7 +3,7 @@
 
 ## 1. Update Bootstrap version 
 
-for update Bootstrap version (4.1.3) visit [Get Bootstrap](https://getbootstrap.com/)
+For update Bootstrap version (4.1.3) visit [Get Bootstrap](https://getbootstrap.com/).
 
 ### 2. Update Bootstrap CSS styling definition
 
@@ -17,7 +17,7 @@ Live Sass Compiler Visual Studio Code extension. ![RequiredOK](https://user-imag
 
 * Standard color palette - Recommended keep unchanged.
 
-```html
+```scss
    $theme-colors : (
     "blue" : #008FAA,
     "indigo" : #6610f2,
@@ -38,7 +38,7 @@ Live Sass Compiler Visual Studio Code extension. ![RequiredOK](https://user-imag
 ```
 
 *  Functional color palette - Recommended to changed for customization color palette. ![RecommendedOK](https://user-images.githubusercontent.com/5030226/61053955-77d89900-a3e6-11e9-87bc-98a4ba63f046.png)
-```html
+```scss
    $theme-colors : (
     "primary": #579599,
     "secondary": #45C1C0,
@@ -57,7 +57,7 @@ Live Sass Compiler Visual Studio Code extension. ![RequiredOK](https://user-imag
 ```
 
 * Font style definition
-```html
+```scss
 ...
  @import url(https://fonts.googleapis.com/css?family=Roboto+Slab:400,300,300italic,400italic,700,700italic);/*main font used throughout website*/
 
