@@ -1,5 +1,5 @@
-* [Structure](API-Library-Structure)
-* [Bootstrap](API-Library-Bootstrap)
+* [Structure](Structure)
+* [Bootstrap](Bootstrap)
 * [CSS](CSS)
 * [JS](JS)
 * [Test](Test)
