@@ -2,7 +2,7 @@
 * [Bootstrap](API-Library-Bootstrap)
 * [CSS](API-Library-CSS)
 * [JS](API-Library-JS)
-* [Test](API-Library-Template)
+* [Test](Test)
 
  <details>
 <summary>Release notes</summary>
