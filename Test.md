@@ -1,6 +1,6 @@
 [Home](Home) / [Test](Test)
 
-### Template Folder - contains Test side and `Template` definitions of Client API.
+### Test Folder - contains Test side and template definitions of Client Aplication.
 
 #### Screen shot of Test Web Site `Template`
 
