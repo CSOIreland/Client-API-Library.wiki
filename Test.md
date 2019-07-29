@@ -22,47 +22,58 @@ http://[your domain]/client/3.0.0/test/index.html#
   * `test\config\config.uat`  - UAT environment version of `config.json`
   * `test\config\config.live` - Lest environment version of `config.json`
 
-* ### `test\css
+* ### `test\css - Client API Library CSS styling
 
-  * `template\css\app.bootstrap.guideline.css` - Template styling definition for Client API Library app.bootstrap.guideline 
+  * `test\css\app.bootstrap.guideline.css` - Template styling definition for Client API Library app.bootstrap.guideline 
 
       [Get Bootstrap v4.1.3](https://getbootstrap.com/).
 
-  * `template\css\app.bootstrap.override.css` - Template styling definition for Client API Library app.bootstrap.override.css.
-  * `template\css\app.library.css` - Template styling definition for Client API Library app.library.css.
-  * `template\css\app.media.css` - Template styling definition for Client API Library app.media.css.
+  * `test\css\app.bootstrap.override.css` - Template styling definition for Client API Library app.bootstrap.override.css.
+  * `test\css\app.library.css` - Template styling definition for Client API Library app.library.css.
+  * `test\css\app.media.css` - Template styling definition for Client API Library app.media.css.
 
-* ### `template\entity - Client Application Navigation Menu templates  
+* ### `test\entity - Client API Library Navigation Menu templates  
 
-  * `template\entity\menu01\sample02\index.html` - Template HTML page for Client API Library index.html.
-  * `template\entity\menu01\sample02\js\sample02.js` - Template Java Script code for Client API Library sample02.js.
-  * `template\entity\menu01\sample02\css\sample02.css` - Template styling definition for Client API Library sample02.css.
-  * `template\entity\menu01\sample03\index.html` - Template HTML page for Client API Library index.html.
-  * `template\entity\menu01\sample03\js\sample02.js` - Template Java Script code for Client API Library sample03.js.
-  * `template\entity\menu01\sample03\css\sample02.css` - Template styling definition for Client API Library sample03.css.
-  * `template\entity\sample01\index.html` - Template HTML page for Client API Library index.html.
-  * `template\entity\sample01\js\sample01.js` - Template Java Script code for Client API Library sample02.js.
-  * `template\entity\sample01\css\sample01.css` - Template styling definition for Client API Library sample02.css.
+  * `test\entity\menu01\sample02\index.html` - Template HTML page for Client API Library index.html.
+  * `test\entity\menu01\sample02\js\sample02.js` - Template Java Script code for Client API Library sample02.js.
+  * `test\entity\menu01\sample02\css\sample02.css` - Template styling definition for Client API Library sample02.css.
+  * `test\entity\menu01\sample03\index.html` - Template HTML page for Client API Library index.html.
+  * `test\entity\menu01\sample03\js\sample02.js` - Template Java Script code for Client API Library sample03.js.
+  * `test\entity\menu01\sample03\css\sample02.css` - Template styling definition for Client API Library sample03.css.
+  * `test\entity\sample01\index.html` - Template HTML page for Client API Library index.html.
+  * `test\entity\sample01\js\sample01.js` - Template Java Script code for Client API Library sample02.js.
+  * `test\entity\sample01\css\sample01.css` - Template styling definition for Client API Library sample02.css.
 
-* ### `template\js  - Client Application Java Scripts templates 
+* ### `test\js  - - Client API Library Java Scripts templates 
   
-  * `template\js\app.constant.js` - Template Java Script code for Client API Library app.constant.js.
-  * `template\js\app.global.js` - Template Java Script code for Client API Library app.global.js.
-  * `template\js\app.library.js` - Template Java Script code for Client API Library app.library.js.
-  * `template\js\app.plugin.js` - Template Java Script code for Client API Library app.plugin.js.
+  * `test\js\app.constant.js` - Template Java Script code for Client API Library app.constant.js.
+  * `test\js\app.global.js` - Template Java Script code for Client API Library app.global.js.
+  * `test\js\app.library.js` - Template Java Script code for Client API Library app.library.js.
+  * `test\js\app.plugin.js` - Template Java Script code for Client API Library app.plugin.js.
 
-* ### `test\template Client Application templates and test page index.html
+* ### `test\template Client Application templates and - Client API Library test page index.html
 
-  * `template\template\css\footer.css` - Template styling definition for Client API Library footer.css.
-  * `template\template\css\header.css` - Template styling definition for Client API Library header.css.
-  * `template\template\css\navigation.css` - Template styling definition for Client API Library navigation.css.
-  * `template\template\js\footer.js` - Template Java Script code for Client API Library app.plugin.js.
-  * `template\template\js\header.js` - Template Java Script code for Client API Library app.plugin.js.
-  * `template\template\js\navigation.js` - Template Java Script code for Client API Library app.plugin.js.
-  * `template\template\footer.html` - Template HTML page for Client API Library footer.html.
-  * `template\template\header.html` - Template HTML page for Client API Library header.html.
-  * `template\template\modal.html` - Template HTML page for Client API Library modal.html.
-  * `template\template\navigation.html` - Template HTML page for Client API Library navigation.html.
-  * `template\template\spinner.html` - Template HTML page for Client API Library spinner.html.
-  * `template\index.html` - Template HTML page for Client API Library index.html.
+  **`test\template\css` - folder**
+
+  * `test\template\css\footer.css` - Template styling definition for Client Application footer.css.
+  * `test\template\css\header.css` - Template styling definition for Client Application header.css.
+  * `test\template\css\navigation.css` - Template styling definition for Client Application navigation.css.
+
+  **`test\template\js` - folder**
+
+  * `test\template\js\footer.js` - Template Java Script code for Client Application app.plugin.js.
+  * `test\template\js\header.js` - Template Java Script code for Client Application app.plugin.js.
+  * `test\template\js\navigation.js` - Template Java Script code for Client Application app.plugin.js.
+
+  **`test\template\` - html files**
+
+  * `test\template\footer.html` - Template HTML page for Client Application footer.html.
+  * `test\template\header.html` - Template HTML page for Client Application header.html.
+  * `test\template\modal.html` - Template HTML page for Client Application modal.html.
+  * `test\template\navigation.html` - Template HTML page for Client Application navigation.html.
+  * `test\template\spinner.html` - Template HTML page for Client Application spinner.html.
+
+
+  * `test\template\index.html` - Template HTML page for Client Application index.html. Test page.
+  * `test\template\index.js` - Template HTML page for Client Application index.html. Test page.
 
