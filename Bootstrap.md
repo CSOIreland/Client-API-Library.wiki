@@ -1,5 +1,6 @@
 [Home](Home) / [Bootstrap](Bootstrap)
 
+The `Bootstrap` folder contains the Bootstrap version used to compile the **SCSS** file `app.bootstrap.guideline.scss` into the homonymous **CSS** stylesheet `app.bootstrap.guideline.css` that can be imported into any derived application.
 
 ## 1. Update Bootstrap version 
 
