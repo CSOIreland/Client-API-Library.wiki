@@ -1,8 +1,8 @@
 [Home](Home) / [JS](JS)
 
-### js Folder 
+### src\js Folder 
 
-The folder contains Java Script code for Client API Library, configuration, Constans and plugin's.
+The folder contains Java Script source-code for Client API Library, configuration, Constans and plugin's.
 
 - `\src\js\api.config.js` - Client API Library configurations.
 - `\src\js\api.constant.js` - Client API Library constants.
