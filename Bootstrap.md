@@ -5,6 +5,8 @@
 
 For update Bootstrap version (4.1.3) visit [Get Bootstrap](https://getbootstrap.com/).
 
+`\bootstrap\4.1.3\` update Bootstrap version folder content.
+
 ### 2. Update Bootstrap CSS styling definition
 
 The `\bootstrap` folder contains the Bootstrap version used to compile the SCSS file app.bootstrap.guideline.scss into the homonymous CSS stylesheet app.bootstrap.guideline.css using SASS compiler.
