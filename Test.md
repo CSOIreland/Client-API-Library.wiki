@@ -51,7 +51,7 @@ http://[your domain]/client/3.0.0/test/index.html#
   * `test\js\app.library.js` - Template Java Script code for Client API Library app.library.js.
   * `test\js\app.plugin.js` - Template Java Script code for Client API Library app.plugin.js.
 
-* ### `test\template` - Client Application templates.  
+* ### `test\template` - Basic templates of a web-application based on the Client API Library that can be used to either test the present library or as a canvas to start a new project (Client Application). 
 
   **`test\template\css` - folder.**
 
