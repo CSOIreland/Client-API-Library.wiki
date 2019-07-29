@@ -11,7 +11,7 @@ http://[your domain]/client/3.0.0/test/index.html#
 
 ![image](https://user-images.githubusercontent.com/5030226/62043023-586ba980-b1f7-11e9-853c-8075a47cebf7.png)
 
-### The folder contains `Template` of file definitions for Client API.
+### The folder contains `Template` definitions for Client API.
 
 ![image](https://user-images.githubusercontent.com/5030226/61801665-145b5c00-ae27-11e9-8ef3-47fef74bea18.png)
 
