@@ -2,7 +2,7 @@
 
 ### Template Folder - contains Test side and `Template` definitions of Client API.
 
-#### Screen shot of testing Web Site `Template`
+#### Screen shot of Test Web Site `Template`
 
 ```json
 http://[your domain]/client/3.0.0/test/index.html#
