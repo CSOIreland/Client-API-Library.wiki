@@ -15,14 +15,14 @@ http://[your domain]/client/3.0.0/test/index.html#
 
 ![image](https://user-images.githubusercontent.com/5030226/62050269-db493000-b208-11e9-9024-fd34d9ec07d0.png)
 
-* ### `test\config - Client API Library config files.
+* ### `test\config` - Client API Library config files.
 
   * `test\config\config.json` - contains development (debug) `template` configuration parameters and constants.
   * `test\config\config.test` - Test environment version of `config.json`
   * `test\config\config.uat`  - UAT environment version of `config.json`
   * `test\config\config.live` - Lest environment version of `config.json`
 
-* ### `test\css - Client API Library CSS styling.
+* ### `test\css` - Client API Library CSS styling.
 
   * `test\css\app.bootstrap.guideline.css` - Template styling definition for Client API Library app.bootstrap.guideline 
 
@@ -32,7 +32,7 @@ http://[your domain]/client/3.0.0/test/index.html#
   * `test\css\app.library.css` - Template styling definition for Client API Library app.library.css.
   * `test\css\app.media.css` - Template styling definition for Client API Library app.media.css.
 
-* ### `test\entity - Client API Library Navigation Menu templates.  
+* ### `test\entity` - Client API Library Navigation Menu templates.  
 
   * `test\entity\menu01\sample02\index.html` - Template HTML page for Client API Library index.html.
   * `test\entity\menu01\sample02\js\sample02.js` - Template Java Script code for Client API Library sample02.js.
@@ -44,14 +44,14 @@ http://[your domain]/client/3.0.0/test/index.html#
   * `test\entity\sample01\js\sample01.js` - Template Java Script code for Client API Library sample02.js.
   * `test\entity\sample01\css\sample01.css` - Template styling definition for Client API Library sample02.css.
 
-* ### `test\js  - Client API Library Java Scripts templates.  
+* ### `test\js`  - Client API Library Java Scripts templates.  
   
   * `test\js\app.constant.js` - Template Java Script code for Client API Library app.constant.js.
   * `test\js\app.global.js` - Template Java Script code for Client API Library app.global.js.
   * `test\js\app.library.js` - Template Java Script code for Client API Library app.library.js.
   * `test\js\app.plugin.js` - Template Java Script code for Client API Library app.plugin.js.
 
-* ### `test\template - Client Application templates.  
+* ### `test\template` - Client Application templates.  
 
   **`test\template\css` - folder.**
 
