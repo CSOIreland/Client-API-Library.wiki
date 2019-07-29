@@ -1,8 +1,8 @@
 [Home](Home) / [Test](Test)
 
-### Test Folder - contains Test side and template definitions of Client Aplication.
+### `Test` Folder - contains Test side and template definitions of Client Aplication.
 
-#### Screen shot of Test Web Site `Template`
+#### Screen shot of `Test` Web Site
 
 ```json
 http://[your domain]/client/3.0.0/test/index.html#
@@ -11,7 +11,7 @@ http://[your domain]/client/3.0.0/test/index.html#
 
 ![image](https://user-images.githubusercontent.com/5030226/62043023-586ba980-b1f7-11e9-853c-8075a47cebf7.png)
 
-### The folder contains `Template` definitions for Client API.
+### The `Test` folder contains templates definitions for Client API.
 
 ![image](https://user-images.githubusercontent.com/5030226/62050269-db493000-b208-11e9-9024-fd34d9ec07d0.png)
 
@@ -65,7 +65,7 @@ http://[your domain]/client/3.0.0/test/index.html#
   * `test\template\js\header.js` - Template Java Script code for Client Application app.plugin.js.
   * `test\template\js\navigation.js` - Template Java Script code for Client Application app.plugin.js.
 
-  **`test\template\` - html files**
+  **`test\template\` - html component files**
 
   * `test\template\footer.html` - Template HTML page for Client Application footer.html.
   * `test\template\header.html` - Template HTML page for Client Application header.html.
@@ -73,6 +73,7 @@ http://[your domain]/client/3.0.0/test/index.html#
   * `test\template\navigation.html` - Template HTML page for Client Application navigation.html.
   * `test\template\spinner.html` - Template HTML page for Client Application spinner.html.
 
+  **`test\` - html and Java Script files for Test page **
 
   * `test\template\index.html` - Template HTML page for Client Application index.html. Test page.
   * `test\template\index.js` - Template HTML page for Client Application index.html. Test page.
