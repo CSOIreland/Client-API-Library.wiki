@@ -13,7 +13,11 @@ http://[your domain]/client/3.0.0/test/index.html#
 
 ### The folder contains `Template` definitions for Client API.
 
-![image](https://user-images.githubusercontent.com/5030226/61801665-145b5c00-ae27-11e9-8ef3-47fef74bea18.png)
+![image](https://user-images.githubusercontent.com/5030226/62050269-db493000-b208-11e9-9024-fd34d9ec07d0.png)
+
+* ### `test\config
+
+ * `test\config\config.json` - 
 
 
 * ### `test\css
