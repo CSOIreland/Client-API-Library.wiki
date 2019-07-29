@@ -15,17 +15,17 @@ http://[your domain]/client/3.0.0/test/index.html#
 
 ![image](https://user-images.githubusercontent.com/5030226/61801665-145b5c00-ae27-11e9-8ef3-47fef74bea18.png)
 
-* `template\css\app.bootstrap.guideline.css` - Template styling definition for Client API Library app.bootstrap.guideline 
+
+* ### `test\css
+
+  * `template\css\app.bootstrap.guideline.css` - Template styling definition for Client API Library app.bootstrap.guideline 
 [Bootstrap v4.1.3](https://getbootstrap.com/).
-
-
-* `template\css
 
   * `template\css\app.bootstrap.override.css` - Template styling definition for Client API Library app.bootstrap.override.css.
   * `template\css\app.library.css` - Template styling definition for Client API Library app.library.css.
   * `template\css\app.media.css` - Template styling definition for Client API Library app.media.css.
 
-* `template\entity  
+* ### `template\entity  
 
   * `template\entity\menu01\sample02\index.html` - Template HTML page for Client API Library index.html.
   * `template\entity\menu01\sample02\js\sample02.js` - Template Java Script code for Client API Library sample02.js.
@@ -37,14 +37,14 @@ http://[your domain]/client/3.0.0/test/index.html#
   * `template\entity\sample01\js\sample01.js` - Template Java Script code for Client API Library sample02.js.
   * `template\entity\sample01\css\sample01.css` - Template styling definition for Client API Library sample02.css.
 
-* `template\js  
+* ### `template\js  
   
   * `template\js\app.constant.js` - Template Java Script code for Client API Library app.constant.js.
   * `template\js\app.global.js` - Template Java Script code for Client API Library app.global.js.
   * `template\js\app.library.js` - Template Java Script code for Client API Library app.library.js.
   * `template\js\app.plugin.js` - Template Java Script code for Client API Library app.plugin.js.
 
-* `template\template
+* ### `test\template
 
   * `template\template\css\footer.css` - Template styling definition for Client API Library footer.css.
   * `template\template\css\header.css` - Template styling definition for Client API Library header.css.
