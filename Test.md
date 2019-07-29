@@ -1,10 +1,13 @@
 [Home](Home) / [Test](Test)
 
-### Template Folder - contains Test side for  definitions of Client API.
+### Template Folder - contains Test side and `Template` definitions of Client API.
 
 #### Screen shot of testing Web Site `Template`
 
-https://domain//client/3.0.0/test/index.html#
+```json
+http://[your domain]/client/3.0.0/test/index.html#
+```
+
 
 ![image](https://user-images.githubusercontent.com/5030226/62043023-586ba980-b1f7-11e9-853c-8075a47cebf7.png)
 
