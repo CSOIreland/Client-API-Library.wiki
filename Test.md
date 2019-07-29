@@ -76,5 +76,5 @@ http://[your domain]/client/3.0.0/test/index.html#
 * ### `test\` - html and Java Script files for Client Application test page.
 
   * `test\template\index.html` - Template HTML page for Client Application index.html. Test page.
-  * `test\template\index.js` - Template HTML page for Client Application index.html. Test page.
+  * `test\template\index.js` - Template Java Script code for Client Application index.js. Test page.
 
