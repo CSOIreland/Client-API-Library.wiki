@@ -1,8 +1,9 @@
 [Home](Home) / [CSS](CSS)
 
-### css Folder 
+### src\css Folder 
 
-The folder contains CSS styling definitions for Client API Library.
+The folder contains CSS styling source-code for Client API Library.
+
 
 ![image](https://user-images.githubusercontent.com/5030226/61799209-9e54f600-ae22-11e9-8acc-fb9831df05b4.png)
 
