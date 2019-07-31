@@ -2,7 +2,7 @@
 
 ### `Test` Folder - contains Test side and template definitions of Client Aplication.
 
-#### Screen shot of `Test` Web Site (URL Version 3.0.0 example)
+#### Screen shot of Version 3.0.0 `Test` Web Site and URL below: 
 
 ```json
 http://[your domain]/client/3.0.0/test/index.html#
