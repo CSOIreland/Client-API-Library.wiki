@@ -10,9 +10,9 @@ The **Client API Library** has the following folder structure:
   * `/js`
 * `/test`
 
+More details about the **Client API Library `** at [Client API Library](https://github.com/CSOIreland/Client-API-Library/wiki).
 
 ***
-
 
 ## `/bootstrap`
 This folder contains the Bootstrap version used to compile the **SCSS** file `app.bootstrap.guideline.scss` into the homonymous **CSS** stylesheet `app.bootstrap.guideline.css` that can be imported into any derived application.
