@@ -4,6 +4,7 @@ The **Client API Library** has the following folder structure:
 
 ## `root/`
 * `/bootstrap`
+  * `/4.1.3`
 * `/src`
   * `/css`
   * `/js`
@@ -16,4 +17,11 @@ This folder contains the Bootstrap version used to compile the **SCSS** file `ap
 This folder contains the JS and CSS source-code of the library.  
 
 ## `/test`
+  * `/config`
+  * `/entity`
+  * `/js`
+  * `/template`
+    * `/css`
+    * `/js`
+
 This is a basic template of a web-application based on the **Client API Library** that can be used to either test the present library or as a canvas to start a new project.  
