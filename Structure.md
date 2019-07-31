@@ -10,7 +10,7 @@ The **Client API Library** has the following folder structure:
   * `/js`
 * `/test`
 
-More details about the **Client API Library `** at [Client API Library](https://github.com/CSOIreland/Client-API-Library/wiki).
+More details about the **Client API Library** at [Client API Library](https://github.com/CSOIreland/Client-API-Library/wiki).
 
 ***
 
