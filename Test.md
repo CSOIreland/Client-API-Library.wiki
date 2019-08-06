@@ -26,7 +26,7 @@ http://[your domain]/client/3.0.0/test/index.html#
 
   * `test\css\app.bootstrap.guideline.css` - Template styling definition for Client API Library app.bootstrap.guideline 
 
-      [Get Bootstrap v4.1.3](https://getbootstrap.com/).
+      [Get Bootstrap](https://getbootstrap.com/).
 
   * `test\css\app.bootstrap.override.css` - Template styling definition for Client API Library app.bootstrap.override.css.
   * `test\css\app.library.css` - Template styling definition for Client API Library app.library.css.
