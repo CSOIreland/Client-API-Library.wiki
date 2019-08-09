@@ -16,6 +16,7 @@ http://[your domain]/client/3.0.0/test/index.html#
 ![image](https://user-images.githubusercontent.com/5030226/62050269-db493000-b208-11e9-9024-fd34d9ec07d0.png)
 
 * ### `test\` - html and Java Script files for Client Application test page.
+This is the entry page for the application. The file contains all necessary CSS and JavaScript resources as well as the HTML structure to display the Test Client Side of the Application.
 
   * `test\template\index.html` - Template HTML page for Client Application index.html.
   * `test\template\index.js` - Template Java Script code for Client Application index.js.
