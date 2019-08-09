@@ -15,9 +15,6 @@ More details about the **Test  Client API Library** at [Client API Library](http
 ***
 
 
-***
-
-
 ## `/test`
   * `/config`
   * `/entity`
