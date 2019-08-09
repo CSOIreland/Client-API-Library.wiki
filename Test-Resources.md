@@ -1,6 +1,6 @@
 [Home](Home) / [Test](Test) / [Resources](Test-Resources)
 
-### 1. `/test\template\index.html
+### 1. `\test\template\index.html
 
 `/test\template\index.html` is the entry page for application (`http://[domain.name]/client/3.0.0/test/index.html#`)
 The file contains required `Resources` entries listed as below:
