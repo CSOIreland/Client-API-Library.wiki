@@ -1,11 +1,19 @@
 [Home](Home) / [Test](Test) / [Configuration](Test-Configuration)
 
-### `Test` Folder - contains Test side and template definitions of Client Aplication.
+### `test\template\index.html` Configuration file.
+
+`test\template\index.html` is the entry page for application (http://[domain.name]/client/3.0.0/test/index.html#) The file contains entries for Test Client API Library Java Script listed as below:
+
+* api.constant.js ![RequiredOK](https://user-images.githubusercontent.com/5030226/61056269-ed466880-a3ea-11e9-83e4-0e9888b6785e.png)
+* api.config.js ![RequiredOK](https://user-images.githubusercontent.com/5030226/61056269-ed466880-a3ea-11e9-83e4-0e9888b6785e.png) 
+* api.library.js ![RequiredOK](https://user-images.githubusercontent.com/5030226/61056269-ed466880-a3ea-11e9-83e4-0e9888b6785e.png)
+* api.plugin.js ![RequiredOK](https://user-images.githubusercontent.com/5030226/61056269-ed466880-a3ea-11e9-83e4-0e9888b6785e.png)
+* api.plugin.dragndrop.js ![RequiredOK](https://user-images.githubusercontent.com/5030226/61056269-ed466880-a3ea-11e9-83e4-0e9888b6785e.png)
 
 #### Screen shot of Version 3.0.0 `Test` Web Site and URL below: 
 
 ```json
-http://[your domain]/client/3.0.0/test/index.html#
+http://[domain.name]/client/3.0.0/test/index.html#
 ```
 
 
