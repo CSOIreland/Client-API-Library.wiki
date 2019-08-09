@@ -122,5 +122,7 @@ The file contains required `Resources` entries listed as below:
 </head>
 ```
 
+***
 
+More details about the **Client API Library `/test`** at [Test](https://github.com/CSOIreland/Client-API-Library/wiki/Test).
 
