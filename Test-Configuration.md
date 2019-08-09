@@ -144,6 +144,8 @@ api.ajax.jsonrpc.request(app.config.url.api.private, "PxStat.System.Settings.Lan
     var numLinks = app.config.url.footer.length;
 ```
 
+***
 
 
+More details about the **Client API Library `/test`** at [Test](https://github.com/CSOIreland/Client-API-Library/wiki/Test).
 
