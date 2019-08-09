@@ -78,7 +78,7 @@ The file contains required `Resources` entries listed as below:
 </head>
 ```
 
-* ### `Application` Optional
+* ### `Application` ![OptionalOK](https://user-images.githubusercontent.com/5030226/62783145-b334b900-bab3-11e9-98eb-8256b5a3592f.png)
 
 ```html
 <head>
