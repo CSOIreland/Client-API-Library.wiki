@@ -2,9 +2,17 @@
 * [Bootstrap](Bootstrap)
 * [CSS](CSS)
 * [JS](JS)
-* [Test](Test)
+
 
  <details>
+
+<summary>Test</summary>
+
+  * [Home](Test)
+  * [Structure](Test-Structure)
+
+ </details>
+
 <summary>Release notes</summary>
 
   * [3.0.0](API-Library-3.0.0)
