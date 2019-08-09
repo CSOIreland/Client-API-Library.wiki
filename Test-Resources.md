@@ -2,7 +2,7 @@
 
 ### 1. **Test Client Side Resources**.
 
-`/test\template\index.html` is the entry page for application (https://domain.name/index.html#)
+`/test\template\index.html` is the entry page for application (`http://[domain.name]/client/3.0.0/test/index.html#`)
 The file contains required `Resources` entries listed as below:
 
 More details about Client API Library Java Script at [Client API Library Java Script](https://github.com/CSOIreland/Client-API-Library/wiki/API-Library-JS).
