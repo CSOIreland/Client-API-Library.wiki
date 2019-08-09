@@ -4,7 +4,6 @@ The **Test Client API Library** has the following folder structure:
 
 ## `/test`
   * `/config`
-  * `/css`
   * `/entity`
   * `/js`
   * `/template`
