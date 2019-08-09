@@ -10,6 +10,7 @@
 
   * [Home](Test)
   * [Structure](Test-Structure)
+  * [Resources](Test-Resources)
   * [Configuration](Test-Configuration)
 
  </details>
