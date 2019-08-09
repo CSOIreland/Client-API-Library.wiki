@@ -81,6 +81,35 @@ The `Test` folder contains templates definitions for Client API.
 api.ajax.jsonrpc.request(app.config.url.api.private, "PxStat.System.Settings.Language_API.Read", { LngIsoCode: null }, "app.create.initiate.callback.readLanguages");
 ```
 
+>* ####  `Title ` configuration
+
+```json
+      {
+          ...
+         "title": "Title [Live]",
+          ...
+      }
+```
+>* ####  `Header` links configuration
+
+```json
+      {
+	"url": {
+		"api": {
+			"public": "https://live-domain.extension/public/api.jsonrpc",
+			"private": "https://live-domain.extension/private/api.jsonrpc"
+		},
+		"header": {
+			"logo": {
+				"alt": "YOUR LOGO HERE",
+				"src": "image/logo.png"
+			}
+		},
+	}
+	...
+      }
+```
+
 >* ####  `Footer` links configuration
 
 ```json
