@@ -13,10 +13,17 @@ The **Test Client API Library** has the following folder structure:
 
 
 ***
+
+* ### `test\template\`
+
 * ### `test\template\index.html` - html and Java Script files for Client Application test page.
 This is the entry page for the application. The file contains all necessary CSS and JavaScript resources as well as the HTML structure to display the Test Client Side of the Application.
 
 * ### `test\template\index.js` - Java Script files for Client Application test page  required by the `test\template\index.html.
+
+
+***
+
 
 * ### `test\css` - Client API Library CSS styling.
 
@@ -27,6 +34,9 @@ This is the entry page for the application. The file contains all necessary CSS 
   * `test\css\app.bootstrap.override.css` - Template styling definition for Client API Library app.bootstrap.override.css.
   * `test\css\app.library.css` - Template styling definition for Client API Library app.library.css.
   * `test\css\app.media.css` - Template styling definition for Client API Library app.media.css.
+
+***
+
 
 * ### `test\entity` - Client API Library Navigation Menu templates.  
 
@@ -40,12 +50,16 @@ This is the entry page for the application. The file contains all necessary CSS 
   * `test\entity\sample01\js\sample01.js` - Template Java Script code for Client API Library sample02.js.
   * `test\entity\sample01\css\sample01.css` - Template styling definition for Client API Library sample02.css.
 
+***
+
 * ### `test\js`  - Client API Library Java Scripts templates.  
   
   * `test\js\app.constant.js` - Template Java Script code for Client API Library app.constant.js.
   * `test\js\app.global.js` - Template Java Script code for Client API Library app.global.js.
   * `test\js\app.library.js` - Template Java Script code for Client API Library app.library.js.
   * `test\js\app.plugin.js` - Template Java Script code for Client API Library app.plugin.js.
+
+***
 
 * ### `test\template` - Basic templates of a web-application based on the Client API Library that can be used to either test the present library or as a canvas to start a new project (Client Application). 
 
