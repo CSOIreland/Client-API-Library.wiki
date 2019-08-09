@@ -2,7 +2,8 @@
 
 ### 1. `\test\template\index.html
 
-`\test\template\index.html` is the entry page for application (`http://[domain.name]/client/3.0.0/test/index.html#`)
+`\test\template\index.html` is the entry page for application (`http://[domain.name]/client/3.0.0/test/index.html#`).
+
 The file contains required `Resources` entries listed as below:
 
 * ### `Favicons` ![RequiredOK](https://user-images.githubusercontent.com/5030226/61056269-ed466880-a3ea-11e9-83e4-0e9888b6785e.png) 
