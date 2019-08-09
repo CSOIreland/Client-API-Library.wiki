@@ -13,7 +13,10 @@ The **Test Client API Library** has the following folder structure:
 
 
 ***
+* ### `test\template\index.html` - html and Java Script files for Client Application test page.
+This is the entry page for the application. The file contains all necessary CSS and JavaScript resources as well as the HTML structure to display the Test Client Side of the Application.
 
+* ### `test\template\index.js` - Java Script files for Client Application test page  required by the `test\template\index.html.
 
 * ### `test\css` - Client API Library CSS styling.
 
