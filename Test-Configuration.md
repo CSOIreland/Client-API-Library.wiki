@@ -144,6 +144,31 @@ api.ajax.jsonrpc.request(app.config.url.api.private, "PxStat.System.Settings.Lan
     var numLinks = app.config.url.footer.length;
 ```
 
+>* ####  `cookieConsent` configuration
+
+```json
+"cookieConsent": {
+		"palette": {
+			"popup": {
+				"background": "#45c1c0",
+				"text": "#ffffff"
+			},
+			"button": {
+				"background": "#006f74",
+				"text": "#ffffff"
+			}
+		},
+		"position": "top",
+		"static": true,
+		"content": {
+			"message": "This website uses cookies. By browsing this website, you agree to our use of cookies.",
+			"dismiss": "Close",
+			"link": "More info",
+			"href": "https://www.cso.ie/en/aboutus/lgdp/dataprotectiontransparency/websiteprivacystatement"
+		}
+	}
+```
+
 ***
 
 
