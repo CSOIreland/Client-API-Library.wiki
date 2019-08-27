@@ -78,6 +78,7 @@ The file contains required `Resources` entries listed as below:
 
 ```html
 <head>
+    <!-- Cookie Consent plugin by Silktide - http://silktide.com/cookieconsent -->
     <!-- TinyMCE - https://www.tiny.cloud/ -->
     <!-- Datatables - https://datatables.net -->
     <!-- Datatables Bootstrap - https://datatables.net/examples/styling/bootstrap4 -->
