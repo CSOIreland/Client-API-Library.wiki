@@ -15,15 +15,3 @@
 
  </details>
 
- <details>
-
-<summary>Release notes</summary>
-
-  * [3.0.0](API-Library-3.0.0)
-  * [3.0.2](API-Library-3.0.2)
-
- </details>
-<summary></summary>
-
- </details>
-
